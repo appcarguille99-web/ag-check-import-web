@@ -1,0 +1,17 @@
+AG CHECK & IMPORT — primera versión de la web
+
+Archivos:
+- index.html: página de inicio
+- inspeccion.html: servicio de inspección precompra
+- importacion.html: búsqueda e importación (sin limitar países)
+- contacto.html: contacto
+- styles.css: estilos compartidos
+
+IMPORTANTE ANTES DE PUBLICAR:
+1. Sustituir CAMBIAR_CORREO@agcheckimport.es por el correo público definitivo.
+2. Sustituir CAMBIAR_TELEFONO por el teléfono/WhatsApp correcto.
+3. Los formularios usan mailto como solución provisional. Para producción conviene conectar un servicio de formularios o un backend para que las solicitudes lleguen de forma fiable.
+4. Añadir política de privacidad, aviso legal y política de cookies según corresponda.
+5. Conectar el dominio en Cloudflare Pages sin modificar los registros de correo existentes ni los subdominios de la aplicación e informes.
+
+Diseño: limpio, pocos elementos visuales, azul marino, rojo y blanco. Sin imágenes de relleno.
