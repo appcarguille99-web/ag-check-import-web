@@ -8,3 +8,5 @@ IMPORTANTE:
 - El correo y teléfono general ya aparecen en los enlaces de contacto: info@agcheckimport.es y 644 870 593.
 - La búsqueda no se limita a Alemania/Suiza/España; se ofrece mercado abierto.
 - Añadir aviso legal, privacidad y cookies antes de publicación definitiva.
+
+DESPLIEGUE: Cloudflare Workers está conectado a la rama main. Los cambios confirmados en esa rama activan la publicación automática. Comprueba el estado de cada implementación en Cloudflare.
