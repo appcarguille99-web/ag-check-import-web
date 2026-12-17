@@ -1,12 +1,1 @@
-AG CHECK & IMPORT — propuesta visual v2
-Incluye inicio, inspección precompra, búsqueda e importación, contacto y estilos compartidos.
-
-IMPORTANTE:
-- Esta es una propuesta de diseño para revisar antes de sustituir los archivos del repositorio.
-- Los formularios son de demostración y NO envían correos todavía.
-- Para que las solicitudes lleguen de forma fiable a info@agcheckimport.es, hay que conectar un endpoint/backend o proveedor de formularios y probarlo.
-- El correo y teléfono general ya aparecen en los enlaces de contacto: info@agcheckimport.es y 644 870 593.
-- La búsqueda no se limita a Alemania/Suiza/España; se ofrece mercado abierto.
-- Añadir aviso legal, privacidad y cookies antes de publicación definitiva.
-
-DESPLIEGUE: Cloudflare Workers está conectado a la rama main. Los cambios confirmados en esa rama activan la publicación automática. Comprueba el estado de cada implementación en Cloudflare.
+AG MOTORS - WEB MULTIPAGINA\n\nAbre index.html para comenzar.\nLos desplegables del encabezado enlazan a páginas HTML independientes: coches.html, motocicletas.html, importacion.html, otros-servicios.html y contacto.html.\nPara probarlo correctamente, conserva todos los archivos en la misma carpeta.\n
