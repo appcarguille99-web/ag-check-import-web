@@ -1,1 +1,10 @@
-AG MOTORS - WEB MULTIPAGINA\n\nAbre index.html para comenzar.\nLos desplegables del encabezado enlazan a páginas HTML independientes: coches.html, motocicletas.html, importacion.html, otros-servicios.html y contacto.html.\nPara probarlo correctamente, conserva todos los archivos en la misma carpeta.\n
+AG Motors · Demostración navegable
+
+Descomprime el ZIP completo y abre index.html. Conserva la carpeta assets junto
+a los HTML, style.css y app.js. También puedes servir esta carpeta como web estática.
+
+La portada y la página de coches enlazan al informe externo del Audi A4.
+La vigencia de ese enlace depende de la aplicación de informes.
+Los formularios abren el cliente de correo o WhatsApp para completar el envío.
+El envío automático al buzón todavía no está conectado.
+Antes de publicar, revisa los textos legales provisionales y las condiciones del servicio.
